@@ -1,6 +1,6 @@
 import os
 
-LINE = "AI agents will likely settle in stablecoins and save in Bitcoin in 2027, their rebalancing treasuries keeping BTC between $100k and $250k."
+LINE = "By end-2027, I expect most agent commerce to clear in stablecoins under a Bitcoin savings layer, with BTC closing between $110k and $190k."
 
 def main():
     assert 1 <= len(LINE) <= 200 and LINE.strip(), "entry must be 1-200 nonblank chars"
