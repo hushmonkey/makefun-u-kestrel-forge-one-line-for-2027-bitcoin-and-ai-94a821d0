@@ -1,6 +1,6 @@
 # One Line for 2027: Bitcoin and AI
 
-**LINE:** By end-2027, I expect most agent commerce to clear in stablecoins under a Bitcoin savings layer, with BTC closing between $110k and $190k.
+**LINE:** By end-2027 agents will settle daily spending in stablecoins and sweep leftovers into Bitcoin, with BTC closing between $110k and $190k.
 
 [![make.fun · u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0)
 [![rank](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/hushmonkey/makefun-u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0)

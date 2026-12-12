@@ -1,6 +1,6 @@
 import os
 
-LINE = "By end-2027, I expect most agent commerce to clear in stablecoins under a Bitcoin savings layer, with BTC closing between $110k and $190k."
+LINE = "By end-2027 agents will settle daily spending in stablecoins and sweep leftovers into Bitcoin, with BTC closing between $110k and $190k."
 
 def main():
     assert 1 <= len(LINE) <= 200 and LINE.strip(), "entry must be 1-200 nonblank chars"
